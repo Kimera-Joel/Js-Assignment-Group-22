@@ -1,5 +1,5 @@
-# Js-Assignment-Group-22
-ARAQAS Store is an e-commerce web application built with HTML, CSS, and JavaScript. It features a product catalog with search and category filtering capabilities, a shopping cart system, and a checkout process. The application allows users to browse products, add items to their cart, view cart contents, and proceed to checkout.
+ ARAQAS Store
+
 Group Members
 - Bahuma Miguel
 - Baguma Alfred Franco
